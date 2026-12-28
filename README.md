@@ -35,7 +35,7 @@ Selçuk Üniversitesi Bilgisayar Mühendisliği bölümünde öğrenciyim ve Nev
 ### Masaüstü, araçlar ve gömülü sistemler
 
 - **[Hasta Takip Otomasyonu](https://github.com/ismailesatucmak/Patient_Tracking_Automation):** Hasta kabul, sevk ve taburcu süreçlerini yöneten C# masaüstü uygulaması.
-- **[claude_repo_scanner](https://github.com/ismailesatucmak/claude_repo_scanner):** Claude Code becerilerini ve MCP sunucularını tarayıp denetleyerek kuran yerel web aracı.
+- **[claude_repo_scanner](https://github.com/ismailesatucmak/claude_repo_scanner):** Claude Code becerilerini ve MCP sunucularını tarayan, onaylanan becerileri denetleyerek kuran yerel web aracı.
 - **[HMI_AutoIrrigation-Feeding](https://github.com/ismailesatucmak/HMI_AutoIrrigation-Feeding):** AirHMI ekranlar için zaman ayarlı sulama ve yemleme kontrolü.
 
 ## Kaynak kodu kapalı çalışmalar
