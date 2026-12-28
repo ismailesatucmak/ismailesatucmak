@@ -63,7 +63,7 @@ Bir büyükşehir belediyesinin gerçek ulaşım verileriyle çalışan, beş uy
 - **Personel giriş-çıkış sistemi:** Yüz tanıma terminalleriyle geçiş ve devam takibi (FastAPI, React)
 - **Kartlı geçiş servisi:** RFID terminalleriyle TCP üzerinden haberleşen .NET 8 uygulaması
 - **Hareketli koltuk simülatörü:** Yarış oyunu telemetrisiyle motor kontrolü (Python)
-- **Akıllı tramvay durağı projeleri:** Konya ve Kocaeli tramvay hatlarında donanım tarafında görev
+- **Akıllı tramvay durağı projeleri:** Tramvay hatlarında donanım tarafında görev
 
 ## Diğer çalışmalar
 
