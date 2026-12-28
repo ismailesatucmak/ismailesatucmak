@@ -13,7 +13,7 @@ Selçuk Üniversitesi Bilgisayar Mühendisliği bölümünde öğrenciyim ve Nev
 | **Mobil** | Kotlin, Jetpack Compose, Capacitor | [DocsApp](https://github.com/ismailesatucmak/DocsApp), [NovelApp](https://github.com/ismailesatucmak/NovelApp) |
 | **Web** | TypeScript, React, Next.js, Tailwind CSS | [DocsApp](https://github.com/ismailesatucmak/DocsApp), toplu taşıma platformu |
 | **Sunucu ve API** | Python, FastAPI, Flask | [claude_repo_scanner](https://github.com/ismailesatucmak/claude_repo_scanner) |
-| **Masaüstü** | C#, .NET, Windows Forms, Entity Framework | [Hasta Takip Otomasyonu](https://github.com/ismailesatucmak/Patient_Tracking_Automation) |
+| **Masaüstü** | C#, .NET, Windows Forms | [Kart eşleştirme oyunu](https://github.com/ismailesatucmak/matchingGame), kartlı geçiş servisi |
 | **Veri ve makine öğrenmesi** | PySpark, pandas, scikit-learn, NumPy | [BVA_Project](https://github.com/ismailesatucmak/BVA_Project) |
 | **Yapay zekâ uygulamaları** | LangChain, Ollama, ChromaDB, Gemini API | Toplu taşıma sohbet asistanı |
 | **Gömülü arayüzler** | C, AirHMI, GPIO | [Otomatik Sulama ve Yemleme](https://github.com/ismailesatucmak/HMI_AutoIrrigation-Feeding) |
@@ -32,9 +32,8 @@ Selçuk Üniversitesi Bilgisayar Mühendisliği bölümünde öğrenciyim ve Nev
 - **[basic_image_precessing](https://github.com/ismailesatucmak/basic_image_precessing):** 19 görüntü işleme yönteminin yalnızca NumPy ile gerçekleştirildiği web uygulaması.
 - **[TuringLab](https://github.com/ismailesatucmak/turinglab-ismailesatucmak71):** Tek şeritli, çok şeritli ve deterministik olmayan Turing makinelerini çalıştıran Python projesi.
 
-### Masaüstü, araçlar ve gömülü sistemler
+### Araçlar ve gömülü sistemler
 
-- **[Hasta Takip Otomasyonu](https://github.com/ismailesatucmak/Patient_Tracking_Automation):** Hasta kabul, sevk ve taburcu süreçlerini yöneten C# masaüstü uygulaması.
 - **[claude_repo_scanner](https://github.com/ismailesatucmak/claude_repo_scanner):** Claude Code becerilerini ve MCP sunucularını tarayan, onaylanan becerileri denetleyerek kuran yerel web aracı.
 - **[HMI_AutoIrrigation-Feeding](https://github.com/ismailesatucmak/HMI_AutoIrrigation-Feeding):** AirHMI ekranlar için zaman ayarlı sulama ve yemleme kontrolü.
 
